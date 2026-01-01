@@ -1,0 +1,623 @@
+[
+    {
+        "id": "P1",
+        "coords": {
+            "x": 45,
+            "y": 91,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P2",
+        "coords": {
+            "x": 53,
+            "y": 142,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P3",
+        "coords": {
+            "x": 47,
+            "y": 193,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P4",
+        "coords": {
+            "x": 46,
+            "y": 245,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P5",
+        "coords": {
+            "x": 52,
+            "y": 290,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P6",
+        "coords": {
+            "x": 44,
+            "y": 340,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P7",
+        "coords": {
+            "x": 54,
+            "y": 381,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P8",
+        "coords": {
+            "x": 54,
+            "y": 432,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P9",
+        "coords": {
+            "x": 53,
+            "y": 482,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P10",
+        "coords": {
+            "x": 54,
+            "y": 530,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P11",
+        "coords": {
+            "x": 58,
+            "y": 575,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P12",
+        "coords": {
+            "x": 57,
+            "y": 624,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P13",
+        "coords": {
+            "x": 161,
+            "y": 94,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P14",
+        "coords": {
+            "x": 163,
+            "y": 142,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P15",
+        "coords": {
+            "x": 160,
+            "y": 194,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P16",
+        "coords": {
+            "x": 166,
+            "y": 241,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P17",
+        "coords": {
+            "x": 164,
+            "y": 286,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P18",
+        "coords": {
+            "x": 164,
+            "y": 329,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P19",
+        "coords": {
+            "x": 166,
+            "y": 379,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P20",
+        "coords": {
+            "x": 163,
+            "y": 428,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P21",
+        "coords": {
+            "x": 160,
+            "y": 473,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P22",
+        "coords": {
+            "x": 166,
+            "y": 522,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P23",
+        "coords": {
+            "x": 164,
+            "y": 571,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P24",
+        "coords": {
+            "x": 167,
+            "y": 620,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P25",
+        "coords": {
+            "x": 396,
+            "y": 90,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P26",
+        "coords": {
+            "x": 398,
+            "y": 140,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P27",
+        "coords": {
+            "x": 400,
+            "y": 188,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P28",
+        "coords": {
+            "x": 402,
+            "y": 236,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P29",
+        "coords": {
+            "x": 402,
+            "y": 284,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P30",
+        "coords": {
+            "x": 401,
+            "y": 331,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P31",
+        "coords": {
+            "x": 401,
+            "y": 377,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P32",
+        "coords": {
+            "x": 403,
+            "y": 427,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P33",
+        "coords": {
+            "x": 407,
+            "y": 525,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P34",
+        "coords": {
+            "x": 407,
+            "y": 573,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P35",
+        "coords": {
+            "x": 409,
+            "y": 622,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P36",
+        "coords": {
+            "x": 509,
+            "y": 89,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P37",
+        "coords": {
+            "x": 509,
+            "y": 139,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P38",
+        "coords": {
+            "x": 512,
+            "y": 188,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P39",
+        "coords": {
+            "x": 511,
+            "y": 236,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P40",
+        "coords": {
+            "x": 512,
+            "y": 285,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P41",
+        "coords": {
+            "x": 513,
+            "y": 328,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P42",
+        "coords": {
+            "x": 514,
+            "y": 379,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P43",
+        "coords": {
+            "x": 512,
+            "y": 424,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P44",
+        "coords": {
+            "x": 519,
+            "y": 521,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P45",
+        "coords": {
+            "x": 518,
+            "y": 567,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P46",
+        "coords": {
+            "x": 521,
+            "y": 617,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P47",
+        "coords": {
+            "x": 751,
+            "y": 84,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P48",
+        "coords": {
+            "x": 752,
+            "y": 134,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P49",
+        "coords": {
+            "x": 752,
+            "y": 185,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P50",
+        "coords": {
+            "x": 754,
+            "y": 233,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P51",
+        "coords": {
+            "x": 755,
+            "y": 283,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P52",
+        "coords": {
+            "x": 755,
+            "y": 329,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P53",
+        "coords": {
+            "x": 756,
+            "y": 375,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P54",
+        "coords": {
+            "x": 755,
+            "y": 419,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P55",
+        "coords": {
+            "x": 757,
+            "y": 472,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P56",
+        "coords": {
+            "x": 759,
+            "y": 519,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P57",
+        "coords": {
+            "x": 760,
+            "y": 567,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P58",
+        "coords": {
+            "x": 762,
+            "y": 614,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P59",
+        "coords": {
+            "x": 908,
+            "y": 140,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P60",
+        "coords": {
+            "x": 910,
+            "y": 190,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P61",
+        "coords": {
+            "x": 911,
+            "y": 235,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P62",
+        "coords": {
+            "x": 912,
+            "y": 283,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P63",
+        "coords": {
+            "x": 913,
+            "y": 330,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P64",
+        "coords": {
+            "x": 914,
+            "y": 376,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P65",
+        "coords": {
+            "x": 914,
+            "y": 426,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P66",
+        "coords": {
+            "x": 915,
+            "y": 474,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P67",
+        "coords": {
+            "x": 915,
+            "y": 518,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P68",
+        "coords": {
+            "x": 914,
+            "y": 566,
+            "width": 70,
+            "height": 30
+        }
+    },
+    {
+        "id": "P69",
+        "coords": {
+            "x": 916,
+            "y": 618,
+            "width": 70,
+            "height": 30
+        }
+    }
+]
